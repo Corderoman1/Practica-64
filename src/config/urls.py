@@ -23,6 +23,7 @@ urlpatterns = [
     path("up/", include("up.urls")),
     path("", include("pages.urls")),
     path("admin/", admin.site.urls),
+    path("accounts/", include("accounts.urls")),
 ]
 if not settings.TESTING:
     urlpatterns = [

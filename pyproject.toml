@@ -14,6 +14,9 @@ dependencies = [
   "ruff==0.15.15",
   "setuptools==82.0.1",
   "whitenoise==6.12.0",
+  "pillow==12.3.0",
+  "djangorestframework",
+  "djangorestframework-simplejwt"
 ]
 
 [tool.ruff]
